@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Oswald:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.encabezado {
+  background: #2e2e2e;
+  padding: 14px 20px;
+}
+
+.content-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.parte1 {
+  display: flex;
+  align-items: center;
+  height: 102vh;
+  background: url("../assets/images/background.png") no-repeat center center/cover;
+  align-items: flex-end;
+}
+
+.texto-1 {
+  padding: 30px 40px;
+  width: 48%;
+}
+
+.texto-1 h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 108px;
+  color: white;
+}
+
+.texto-1 p {
+  font-size: 28px;
+  line-height: 1.6;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.register {
+  background-color: #ff5a00;
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 80px;
+  border-radius: 3px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 24px;
+}
+
+.parte2 {
+  background-color: #ff5a00;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.texto2 h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.texto2 p {
+  font-size: 20px;
+  color: white;
+  width: 42%;
+  margin: 0 auto 60px auto;
+  line-height: 1.6;
+}
+
+.tarjetas-dance {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+  flex-wrap: wrap;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.tarje {
+  background-color: #2e2e2e;
+  border-radius: 5px;
+  width: 30%;
+}
+
+.tarje img {
+  width: 100%;
+  display: block;
+}
+
+.tarje-inf {
+  padding: 27px;
+}
+
+.tarje-inf h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 30px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.tarje-inf p {
+  font-size: 20px;
+  color: #cccccc;
+  line-height: 1.5;
+}
+
+.parte3 {
+  background-color: #2e2e2e;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.texto3 h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 62px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.texto3 p {
+  font-size: 30px;
+  color: #cccccc;
+  line-height: 1.6;
+  margin-bottom: 60px;
+}
+
+.tarjetas-pircing {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+  flex-wrap: wrap;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.tarjeta2 {
+  background-color: #ff5a00;
+  border-radius: 5px;
+  padding: 40px 20px;
+  width: 30%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tarjeta2 img {
+  width: 35%;
+  margin: 0 auto 20px auto;
+}
+
+.tarjeta2 h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 30px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.tarjeta2 p {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 30px;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prec {
+  background-color: #2e2e2e;
+  color: white;
+  font-size: 24px;
+  padding: 12px 0;
+  border-radius: 3px;
+  font-family: 'Oswald', sans-serif;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.final {
+  background: #ff5a00;
+  color: white;
+  padding: 40px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.final p {
+  font-size: 22px;
+}
+
+@media(max-width: 1279px) {
+  .texto-1 h1 {
+    font-size: 80px;
+  }
+
+  .texto-1 p {
+    font-size: 22px;
+  }
+
+  .register {
+    font-size: 20px;
+    padding: 14px 60px;
+  }
+
+  .texto2 h2 {
+    font-size: 40px;
+  }
+
+  .texto2 p {
+    font-size: 18px;
+    width: 60%;
+  }
+
+  .texto3 h1 {
+    font-size: 48px;
+  }
+
+  .texto3 p {
+    font-size: 24px;
+  }
+
+  .tarjeta2 {
+    width: 28%;
+    padding: 30px 15px;
+  }
+}
+
+@media(max-width: 920px) {
+  .texto-1 {
+    width: 60%;
+  }
+
+  .texto-1 h1 {
+    font-size: 60px;
+  }
+
+  .texto-1 p {
+    font-size: 20px;
+  }
+
+  .register {
+    font-size: 18px;
+    padding: 12px 40px;
+  }
+
+  .tarje,
+  .tarjeta2 {
+    width: 46%;
+    margin: 8px;
+  }
+
+  .texto2 p {
+    width: 70%;
+    font-size: 18px;
+  }
+
+  .texto3 h1 {
+    font-size: 40px;
+  }
+
+  .texto3 p {
+    font-size: 22px;
+  }
+}
+
+@media(max-width: 768px) {
+    .parte1 {
+    height: auto;
+    justify-content: center;
+  }
+  
+  .texto-1 {
+    width: 80%;
+    text-align: center;
+  }
+
+  .texto-1 h1 {
+    font-size: 48px;
+  }
+
+  .texto-1 p {
+    font-size: 18px;
+  }
+
+  .register {
+    font-size: 16px;
+    padding: 10px 30px;
+  }
+
+  .tarje,
+  .tarjeta2 {
+    width: 80%;
+    margin: 6px;
+  }
+
+  .texto2 h2 {
+    font-size: 32px;
+  }
+
+  .texto2 p {
+    width: 80%;
+    font-size: 16px;
+  }
+
+  .texto3 h1 {
+    font-size: 32px;
+  }
+
+  .texto3 p {
+    font-size: 18px;
+  }
+}
+
+@media(max-width: 480px) {
+  .parte1 {
+    height: auto;
+    padding: 40px 20px;
+    justify-content: center;
+  }
+
+  .texto-1 {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .texto-1 h1 {
+    font-size: 36px;
+  }
+
+  .texto-1 p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .register {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  .tarjeta2, .tarje {
+    width: 100%;
+    margin: 6px;
+  }
+
+  .texto2 h2 {
+    font-size: 28px;
+  }
+
+  .texto2 p {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .texto3 h1 {
+    font-size: 28px;
+  }
+
+  .texto3 p {
+    font-size: 14px;
+  }
+
+  .final p {
+    font-size: 16px;
+  }
+}
